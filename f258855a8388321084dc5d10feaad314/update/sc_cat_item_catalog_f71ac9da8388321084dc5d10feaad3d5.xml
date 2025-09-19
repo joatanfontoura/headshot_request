@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog">
+    <sc_cat_item_catalog action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Headshot request">2b1ac5da8388321084dc5d10feaad3fd</sc_cat_item>
+        <sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog>
+        <sys_class_name>sc_cat_item_catalog</sys_class_name>
+        <sys_created_by>joatan</sys_created_by>
+        <sys_created_on>2025-09-19 22:11:18</sys_created_on>
+        <sys_id>f71ac9da8388321084dc5d10feaad3d5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Service Catalog.Headshot request</sys_name>
+        <sys_package display_value="Headshot request app" source="x_738256_headsho_0">f258855a8388321084dc5d10feaad314</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Headshot request app">f258855a8388321084dc5d10feaad314</sys_scope>
+        <sys_update_name>sc_cat_item_catalog_f71ac9da8388321084dc5d10feaad3d5</sys_update_name>
+        <sys_updated_by>joatan</sys_updated_by>
+        <sys_updated_on>2025-09-19 22:23:46</sys_updated_on>
+    </sc_cat_item_catalog>
+</record_update>
