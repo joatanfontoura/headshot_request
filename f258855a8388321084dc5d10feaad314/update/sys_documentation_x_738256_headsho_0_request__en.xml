@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="Headshot request app Request" language="en" table="x_738256_headsho_0_request">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>Headshot request app Request</label>
+            <language>en</language>
+            <name>x_738256_headsho_0_request</name>
+            <plural>Headshot request app Requests</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>joatan</sys_created_by>
+            <sys_created_on>2025-09-19 22:03:37</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Headshot request app Request</sys_name>
+            <sys_package display_value="Headshot request app" source="x_738256_headsho_0">f258855a8388321084dc5d10feaad314</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Headshot request app">f258855a8388321084dc5d10feaad314</sys_scope>
+            <sys_update_name>sys_documentation_x_738256_headsho_0_request__en</sys_update_name>
+            <sys_updated_by>joatan</sys_updated_by>
+            <sys_updated_on>2025-09-19 22:03:37</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

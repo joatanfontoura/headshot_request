@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="INSERT_OR_UPDATE">
+        <can_read>true</can_read>
+        <can_share>true</can_share>
+        <can_write>true</can_write>
+        <dashboard display_value="Headshot request app Requests">2d6885d68384321084dc5d10feaad312</dashboard>
+        <group/>
+        <owner>true</owner>
+        <role/>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>joatan</sys_created_by>
+        <sys_created_on>2025-09-19 22:03:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ad6885d68384321084dc5d10feaad315</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>2d6885d68384321084dc5d10feaad312</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Headshot request app" source="x_738256_headsho_0">f258855a8388321084dc5d10feaad314</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Headshot request app">f258855a8388321084dc5d10feaad314</sys_scope>
+        <sys_update_name>par_dashboard_permission_ad6885d68384321084dc5d10feaad315</sys_update_name>
+        <sys_updated_by>joatan</sys_updated_by>
+        <sys_updated_on>2025-09-19 22:03:47</sys_updated_on>
+        <user display_value="Joatan Fontoura">ed218e108385221084dc5d10feaad3a2</user>
+    </par_dashboard_permission>
+</record_update>
